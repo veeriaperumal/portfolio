@@ -1,0 +1,198 @@
+{
+"$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+"notGrouped": "bottom",
+"groupings": [
+{
+"title": "Business Fundamentals",
+"description": "Core business knowledge.",
+"skills": [
+"business-models",
+"value-proposition-design",
+"market-segmentation",
+"competitive-analysis",
+"unit-economics",
+"business-strategy",
+"revenue-models"
+]
+},
+{
+"title": "Market Research",
+"description": "Understanding customers and markets.",
+"skills": [
+"customer-interviews",
+"customer-personas",
+"jobs-to-be-done",
+"market-sizing",
+"tam-sam-som",
+"industry-analysis",
+"competitor-research"
+]
+},
+{
+"title": "Business Analysis",
+"description": "Requirement gathering and process analysis.",
+"skills": [
+"stakeholder-analysis",
+"requirement-gathering",
+"functional-requirements",
+"non-functional-requirements",
+"gap-analysis",
+"business-process-mapping",
+"use-cases",
+"user-stories"
+]
+},
+{
+"title": "Product Discovery",
+"description": "Finding valuable product opportunities.",
+"skills": [
+"problem-discovery",
+"customer-validation",
+"solution-validation",
+"lean-startup",
+"design-thinking",
+"mvp-definition",
+"product-market-fit"
+]
+},
+{
+"title": "Product Management",
+"description": "Building and managing products.",
+"skills": [
+"product-roadmapping",
+"backlog-management",
+"feature-prioritization",
+"release-planning",
+"product-lifecycle-management",
+"stakeholder-management",
+"product-strategy"
+]
+},
+{
+"title": "Product Ownership",
+"description": "Managing execution and delivery.",
+"skills": [
+"scrum-product-owner",
+"sprint-planning",
+"acceptance-criteria",
+"epics",
+"user-story-mapping",
+"backlog-refinement",
+"definition-of-done"
+]
+},
+{
+"title": "Requirements Engineering",
+"description": "Documentation and specifications.",
+"skills": [
+"prd-writing",
+"brd-writing",
+"frd-writing",
+"srs-writing",
+"acceptance-criteria-writing",
+"wireframe-documentation",
+"process-documentation"
+]
+},
+{
+"title": "UX & Customer Experience",
+"description": "Creating better customer experiences.",
+"skills": [
+"customer-journey-mapping",
+"user-flows",
+"information-architecture",
+"wireframing",
+"usability-testing",
+"customer-feedback-analysis"
+]
+},
+{
+"title": "Data & Analytics",
+"description": "Data-driven decision making.",
+"skills": [
+"product-analytics",
+"cohort-analysis",
+"retention-analysis",
+"conversion-analysis",
+"funnel-analysis",
+"kpi-design",
+"dashboard-design"
+]
+},
+{
+"title": "Growth & Marketing",
+"description": "Acquiring and retaining customers.",
+"skills": [
+"growth-strategy",
+"customer-acquisition",
+"seo-fundamentals",
+"content-marketing",
+"email-marketing",
+"retention-strategy",
+"growth-experiments"
+]
+},
+{
+"title": "Finance & Metrics",
+"description": "Business financial understanding.",
+"skills": [
+"pricing-strategy",
+"financial-modeling",
+"cash-flow-management",
+"profit-loss-analysis",
+"budgeting",
+"forecasting",
+"startup-metrics"
+]
+},
+{
+"title": "Operations",
+"description": "Running and scaling businesses.",
+"skills": [
+"process-design",
+"sop-creation",
+"vendor-management",
+"risk-management",
+"quality-management",
+"resource-planning"
+]
+},
+{
+"title": "Leadership & Management",
+"description": "Managing people and teams.",
+"skills": [
+"team-building",
+"hiring-process",
+"performance-management",
+"conflict-resolution",
+"leadership-communication",
+"decision-making"
+]
+},
+{
+"title": "Agile & Delivery",
+"description": "Modern product delivery practices.",
+"skills": [
+"scrum",
+"kanban",
+"agile-principles",
+"sprint-management",
+"release-management",
+"retrospectives"
+]
+},
+{
+"title": "Startup & Founder Skills",
+"description": "Skills required to build startups.",
+"skills": [
+"startup-validation",
+"founder-led-sales",
+"pitch-deck-creation",
+"fundraising",
+"investor-relations",
+"go-to-market-strategy",
+"startup-scaling"
+]
+}
+]
+}
